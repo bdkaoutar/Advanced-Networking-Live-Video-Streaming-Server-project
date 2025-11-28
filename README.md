@@ -1,4 +1,4 @@
-# 📡 Live Video Streaming Server – UDP Multiclient Streaming with Authentication
+# Live Video Streaming Server – UDP Multiclient Streaming with Authentication
 
 A real-time video streaming system built using **Python, UDP sockets, OpenCV, Tkinter, and JPEG compression**.  
 The project implements a complete architecture where a server captures video from a webcam and streams it live to multiple authenticated clients with **minimal latency**.
